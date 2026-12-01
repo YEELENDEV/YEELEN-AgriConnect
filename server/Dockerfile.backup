@@ -1,4 +1,4 @@
-FROM postgres:18-alpine
+FROM postgres:19-alpine
 COPY backup.sh /backup.sh
 RUN chmod +x /backup.sh
 
